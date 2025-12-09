@@ -12,6 +12,7 @@ from app.core.middleware import RequestLoggingMiddleware, ErrorHandlingMiddlewar
 from app.core.exceptions import AppException
 from app.db.base import init_db, close_db
 from app.api.health import router as health_router
+from app.api.documents import router as documents_router
 
 # Configure logging
 configure_logging()
@@ -87,6 +88,7 @@ async def general_exception_handler(request, exc: Exception):
 
 # Include routers
 app.include_router(health_router, prefix="", tags=["Health"])
+app.include_router(documents_router, prefix="", tags=["Documents"])
 
 # Root endpoint
 @app.get("/", tags=["Root"])
