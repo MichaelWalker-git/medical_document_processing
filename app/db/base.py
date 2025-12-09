@@ -15,12 +15,11 @@ class Base(DeclarativeBase):
 
 
 # Create async engine
+# Note: pool_size and max_overflow are not used with asyncpg
 engine = create_async_engine(
     settings.database_url,
-    echo=settings.db_echo,
-    pool_size=settings.db_pool_size,
-    max_overflow=settings.db_max_overflow,
-    poolclass=NullPool if settings.is_development else None,
+    echo=settings.debug,
+    pool_pre_ping=True,
 )
 
 # Create async session factory
@@ -55,6 +54,9 @@ async def get_db() -> AsyncGenerator[AsyncSession, None]:
 
 async def init_db() -> None:
     """Initialize database - create all tables"""
+    # Import models to register them with Base.metadata
+    from app import models  # noqa
+    
     async with engine.begin() as conn:
         await conn.run_sync(Base.metadata.create_all)
 
