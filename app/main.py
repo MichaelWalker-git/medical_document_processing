@@ -13,6 +13,7 @@ from app.core.exceptions import AppException
 from app.db.base import init_db, close_db
 from app.api.health import router as health_router
 from app.api.documents import router as documents_router
+from app.api.summarization import router as summarization_router
 
 # Configure logging
 configure_logging()
@@ -89,6 +90,7 @@ async def general_exception_handler(request, exc: Exception):
 # Include routers
 app.include_router(health_router, prefix="", tags=["Health"])
 app.include_router(documents_router, prefix="", tags=["Documents"])
+app.include_router(summarization_router, prefix="", tags=["Summarization"])
 
 # Root endpoint
 @app.get("/", tags=["Root"])
