@@ -1,0 +1,43 @@
+SOAP Note — Encounter Date: 2024-04-12
+Patient: Robt. Johnson    DOB: 08/22/1962
+MRN: 10042
+
+S: 61 y/o M here for f/u DM2 and HTN. Pt reports BG readings at home "mostly in the 140s-160s fasting." Admits occasional dietary indiscretions. Denies polyuria, polydipsia, visual changes, numbness/tingling in extremities. BP "runs high sometimes" per pt, doesn't always take lisinopril bc of dry cough. Currently on metformin 1000mg BID, lisinopril 10mg daily (poor compliance), atorvastatin 20mg qhs.
+
+ALLERGIES: PENICILLIN (rash), SULFA (hives)
+
+O:
+VS: BP 152/94, HR 76, T 98.4F, Wt 218 lbs (up 4 lbs)
+Gen: obese M, NAD
+CV: RRR, no m/r/g
+Lungs: CTA
+Ext: no edema, monofilament intact bilat feet, DP pulses 2+
+
+Labs (today):
+HbA1c: 7.8% (prev 7.2% six months ago)
+Cr: 1.1, eGFR 72
+UA: trace protein
+
+A:
+1. DM2 - worsening control, HbA1c up from 7.2 to 7.8%
+2. HTN - uncontrolled, likely due to medication non-compliance
+3. CKD stage 2 - stable, trace proteinuria
+4. Obesity
+5. Hyperlipidemia - on statin
+
+P:
+- Continue metformin 1000mg BID
+- D/C lisinopril due to cough → start losartan 50mg daily for HTN and renal protection
+- Add glipizide 5mg daily before breakfast for improved glycemic control
+- Reinforce dietary counseling, refer to diabetes educator
+- Repeat HbA1c, BMP in 3 months
+- RTC 3 months
+
+Rx:
+1. Losartan 50mg #30, 1 tab PO daily, refills 3
+2. Glipizide 5mg #30, 1 tab PO qAM before breakfast, refills 3
+
+Signed:
+Dr. Patricia Wong, MD
+Internal Medicine
+

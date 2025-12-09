@@ -1,0 +1,56 @@
+SOAP Note — Encounter Date: 2024-02-14
+Patient: Jennifer Walsh
+DOB: 1990-07-08
+
+S: 33 y/o F presents w/ concern about "heart racing" episodes x 3 weeks. Describes sudden onset palpitations lasting 5-15 min, occurring 2-3x/week, sometimes at rest. Associated w/ mild lightheadedness, no syncope, no chest pain. Denies SOB, leg swelling. Episodes resolve spontaneously. Stress level high (new job). Drinks 4-5 cups coffee/day, occasional energy drinks. No illicit drug use. PMH: anxiety (not on meds), migraines. FHx: mother w/ "thyroid problem."
+
+O:
+VS: BP 122/78, HR 72 (regular, at rest), RR 14
+Gen: anxious-appearing but NAD
+CV: RRR, no murmurs, no JVD
+Lungs: CTA
+Thyroid: mildly enlarged, smooth, no nodules
+Ext: no tremor, no edema
+
+ECG: NSR, rate 74, normal axis, no ST/T changes, no delta wave, PR 160ms, QTc 420ms
+
+Labs ordered: TSH, free T4, CBC, CMP, Mg
+
+A:
+1. Palpitations - differential:
+   - Excessive caffeine intake (most likely)
+   - Anxiety/panic attacks
+   - Hyperthyroidism (thyroid mildly enlarged, FHx)
+   - SVT/arrhythmia (less likely given normal ECG, but paroxysmal)
+   - Anemia (unlikely but checking)
+2. Possible goiter - needs evaluation
+3. Caffeine overuse
+4. Anxiety - untreated
+
+P:
+- Await labs (TSH, fT4 particularly important)
+- STRONGLY advise caffeine reduction - max 1-2 cups coffee/day, eliminate energy drinks
+- If palpitations persist after caffeine reduction + normal labs → Holter monitor
+- Thyroid ultrasound if TSH abnormal or goiter confirmed
+- Discussed anxiety management options - pt declines meds for now, interested in therapy
+- Refer to behavioral health for CBT
+- RTC 2 weeks for lab review
+
+If episodes become prolonged (>30 min), associated w/ chest pain, SOB, or syncope → ED
+
+Signed:
+Dr. Rachel Kim, MD
+Internal Medicine
+
+--- 
+ADDENDUM (02/16/24, 9:15 AM):
+Lab results back:
+- TSH: 0.15 mIU/L (LOW, ref 0.4-4.0)
+- Free T4: 2.8 ng/dL (HIGH, ref 0.8-1.8)
+- CBC, CMP, Mg: WNL
+
+Assessment updated: Hyperthyroidism confirmed. Etiology TBD (Graves vs thyroiditis vs nodule).
+Plan: Called pt, scheduled urgent f/u tomorrow. Ordered thyroid ultrasound and TSI/TPO antibodies. Will discuss treatment options (methimazole vs other). Advised pt to continue caffeine restriction, avoid strenuous exercise until evaluated. If develops fever, severe palpitations, or confusion → ED for thyroid storm evaluation.
+
+- Dr. Kim
+

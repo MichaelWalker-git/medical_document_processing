@@ -1,0 +1,42 @@
+SOAP Note — Encounter Date: 2024-07-22
+Patient: Maria Santos
+DOB: 1978-06-15
+
+S: 46 y/o F presents w/ 3-week hx of fatigue, intermittent low-grade fever, and joint pain. Describes fatigue as "overwhelming," worse in afternoon, not improved w/ rest. Joint pain affects wrists, knees, and small joints of hands bilaterally - worse in AM w/ ~1hr stiffness. Intermittent low-grade temps (99-100F) at home, no documented fever today. Also reports mild hair thinning over past 2-3 months and new sensitivity to sunlight (facial rash after sun exposure last week, resolved). Denies recent illness, travel, tick exposure. No oral ulcers, no Raynaud's. PMH: hypothyroidism (on levothyroxine), migraines. FHx: mother w/ "arthritis" - unsure of type.
+
+O:
+Vitals: BP 118/76, HR 78, T 98.8F, Wt 142 lbs
+Gen: fatigued-appearing, NAD
+Skin: no active rash today, no malar erythema currently visible, mild alopecia diffuse pattern
+HEENT: oral mucosa clear, no ulcers, no lymphadenopathy
+CV: RRR, no murmurs
+Lungs: CTA bilat
+MSK: mild synovitis MCP joints bilat, tenderness at wrists bilat, knees - small effusion L > R, ROM limited by discomfort. No joint deformity.
+Neuro: intact
+
+Labs pending: CBC w/ diff, CMP, ESR, CRP, ANA, anti-dsDNA, C3/C4, RF, anti-CCP, TSH, UA
+
+A:
+1. Polyarthralgia w/ inflammatory features - differential includes:
+   - Systemic lupus erythematosus (SLE) - photosensitivity, arthritis, fatigue, hair loss concerning
+   - Rheumatoid arthritis - symmetric small joint involvement, AM stiffness
+   - Viral arthritis - less likely given duration
+   - Thyroid-related - unlikely given symptoms pattern, but will recheck TSH
+2. Fatigue - multifactorial, pending workup
+3. Hypothyroidism - stable on current dose per pt, will confirm w/ TSH
+
+P:
+- Await lab results before definitive dx
+- Start naproxen 500mg BID w/ food for symptom relief
+- Strict sun protection, SPF 50+ daily
+- Pt educated on concerning symptoms: worsening rash, oral ulcers, pleuritic chest pain, significant fever - call or return immediately
+- Rheumatology referral pending lab results
+- RTC 1 week for lab review and reassessment
+- If ANA+, anti-dsDNA+, low complements → high suspicion SLE, expedite rheum
+
+Note: Dx uncertain at this time. Clinical picture concerning for early connective tissue disease vs RA. Will reassess with serology.
+
+Signed:
+Dr. Karen O'Brien, MD
+Internal Medicine
+

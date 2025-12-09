@@ -1,0 +1,60 @@
+SOAP Note — Encounter Date: 2024-03-28
+Patient: Michael Torres
+DOB: 1975-04-22
+
+S: 48 y/o M here for routine f/u. PMH significant for:
+- Type 2 DM (dx 2018)
+- HTN
+- Obesity (BMI 34)
+- OSA on CPAP
+- Depression (stable on meds)
+
+Current medications per pt:
+- Metformin 1000mg BID
+- Lisinopril 20mg daily
+- Metoprolol succinate 50mg daily
+- Sertraline 50mg daily
+- "Some vitamin D"
+- "A baby aspirin"
+
+Pt reports feeling well. Compliant with CPAP "most nights." BG readings 130-180 fasting. Denies chest pain, SOB, edema, depression/anxiety symptoms. Sleeps ~6 hrs/night.
+
+O:
+VS: BP 134/82, HR 62, Wt 242 lbs (stable), BMI 34.2
+Gen: obese M, NAD
+CV: bradycardic, regular, no murmurs
+Lungs: CTA
+Ext: no edema
+
+Labs (fasting, drawn 03/21/24):
+HbA1c: 7.4%
+LDL: 142 mg/dL
+HDL: 38 mg/dL
+TG: 195 mg/dL
+Cr: 0.9, eGFR >90
+ALT/AST: normal
+
+A:
+1. DM2 - suboptimally controlled (HbA1c 7.4%, goal <7%)
+2. Dyslipidemia - LDL not at goal for diabetic pt (should be <70-100)
+3. HTN - reasonably controlled
+4. OSA - using CPAP
+5. Depression - stable
+6. Obesity - unchanged
+
+P:
+- Add empagliflozin 10mg daily (CV/renal benefits in DM)
+- Start atorvastatin 40mg qhs (high-intensity statin indicated for DM + dyslipidemia)
+- Continue other meds unchanged
+- Reinforce lifestyle: diet, exercise, weight loss
+- Encourage nightly CPAP use
+- f/u 3 months, repeat HbA1c and lipids
+
+Rx:
+1. Empagliflozin 10mg #30, 1 tab PO daily, refills 3
+2. Atorvastatin 40mg #30, 1 tab PO qhs, refills 3
+
+Signed:
+Dr. Andrew Foster, MD
+Internal Medicine
+

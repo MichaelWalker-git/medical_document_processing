@@ -1,0 +1,46 @@
+SOAP Note — Encounter Date: 2024-09-18
+Patient: James R. Mitchell (patient--001)
+DOB: 1985-03-14
+
+S: Pt presents for 6-month f/u on hyperlipidemia mgmt. Reports taking atorvastatin 40 mg daily as prescribed. Denies muscle pain, weakness, or dark urine. States has been more consistent with diet modifications, reports exercising 3-4x/week. Wife notes pt has been occasionally forgetful about evening doses. C/o intermittent mild heartburn, possibly related to dietary changes. Denies CP, palpitations, SOB, edema.
+
+O:
+Vitals:
+BP: 126/78 mmHg
+HR: 68 bpm
+Wt: 186 lbs (down from 192 lbs)
+Temp: 98.1°F
+
+Labs (drawn 2024-09-10):
+LDL: 98 mg/dL (prev 165, now at goal <100)
+HDL: 44 mg/dL (improved from 38)
+Triglycerides: 128 mg/dL (improved from 145)
+LFTs: AST 32, ALT 38 - within normal limits
+FBG: 102 mg/dL (borderline, prev not documented)
+
+Physical exam: NAD, CV RRR no murmurs, lungs CTA bilat, abd soft NT/ND
+
+A:
+1. Hyperlipidemia - well controlled on current statin therapy, at LDL goal
+2. Borderline fasting glucose - monitor, may indicate prediabetes
+3. GERD symptoms - likely dietary, mild
+4. Overweight - improved, continue lifestyle modifications
+
+P:
+- Continue atorvastatin 40 mg PO daily at bedtime
+- Discussed importance of medication adherence, recommend pill organizer
+- Trial OTC omeprazole 20 mg daily x2 weeks for heartburn, if persists refer GI
+- Repeat FBG and HbA1c at next visit to evaluate glucose trend
+- Continue diet/exercise regimen, target additional 5-10 lb weight loss
+- RTC 6 months or PRN
+
+Prescription:
+Atorvastatin 40 mg tab
+Disp: #90 (ninety) tabs
+Sig: 1 tab PO qHS
+Refills: 3
+
+Signed:
+Dr. Mark Reynolds, MD
+Internal Medicine
+
