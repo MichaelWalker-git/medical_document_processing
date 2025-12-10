@@ -38,6 +38,7 @@ class Settings(BaseSettings):
     
     # AWS Bedrock
     aws_region: str = Field(default="us-east-1", alias="AWS_REGION")
+    aws_profile: str | None = Field(default=None, alias="AWS_PROFILE")
     aws_access_key_id: str | None = Field(default=None, alias="AWS_ACCESS_KEY_ID")
     aws_secret_access_key: str | None = Field(default=None, alias="AWS_SECRET_ACCESS_KEY")
     bedrock_model_sonnet: str = Field(
@@ -53,6 +54,27 @@ class Settings(BaseSettings):
     titan_embedding_model: str = Field(
         default="amazon.titan-embed-text-v2:0",
         alias="TITAN_EMBEDDING_MODEL"
+    )
+    
+    # LLM Provider Selection
+    llm_provider: str = Field(
+        default="bedrock",
+        alias="LLM_PROVIDER"
+    )  # "bedrock" or "openai"
+    
+    # OpenAI Configuration
+    openai_api_key: str | None = Field(default=None, alias="OPENAI_API_KEY")
+    openai_model: str = Field(
+        default="gpt-4-turbo-preview",
+        alias="OPENAI_MODEL"
+    )
+    openai_embedding_model: str = Field(
+        default="text-embedding-3-small",
+        alias="OPENAI_EMBEDDING_MODEL"
+    )
+    openai_embedding_dimensions: int = Field(
+        default=1536,
+        alias="OPENAI_EMBEDDING_DIMENSIONS"
     )
     
     # NIH APIs

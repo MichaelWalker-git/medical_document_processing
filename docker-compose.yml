@@ -24,24 +24,22 @@ services:
 
   # FastAPI Application
   api:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    build: .
     container_name: medical-docs-api
+    user: root
+    ports:
+      - "8000:8000"
+    volumes:
+      - ~/.aws:/root/.aws:ro
+      - ./.env:/app/.env:ro
+      - ./app:/app/app
+      - ./data:/app/data
+      - ./tests:/app/tests
     environment:
       - DATABASE_URL=postgresql+asyncpg://postgres:postgres@postgres:5432/medical_docs
       - ENVIRONMENT=development
       - DEBUG=true
       - LOG_LEVEL=INFO
-      - AWS_REGION=${AWS_REGION:-us-east-1}
-      - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}
-      - AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY}
-    ports:
-      - "8000:8000"
-    volumes:
-      - ./app:/app/app
-      - ./data:/app/data
-      - ./tests:/app/tests
     depends_on:
       postgres:
         condition: service_healthy

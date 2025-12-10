@@ -19,6 +19,9 @@ email-validator>=2.1.0
 boto3>=1.34.0
 botocore>=1.34.0
 
+# OpenAI
+openai>=1.10.0
+
 # Vector & Embeddings
 tiktoken>=0.5.2
 

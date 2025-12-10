@@ -16,6 +16,8 @@ from app.api.documents import router as documents_router
 from app.api.summarization import router as summarization_router
 from app.api.ingestion import router as ingestion_router
 from app.api.rag import router as rag_router
+from app.api.extraction import router as extraction_router
+from app.api.fhir import router as fhir_router, root_router as fhir_root_router
 
 # Configure logging
 configure_logging()
@@ -95,6 +97,9 @@ app.include_router(documents_router, prefix="", tags=["Documents"])
 app.include_router(summarization_router, prefix="", tags=["Summarization"])
 app.include_router(ingestion_router, prefix="", tags=["Ingestion"])
 app.include_router(rag_router, prefix="", tags=["RAG Q&A"])
+app.include_router(extraction_router, prefix="", tags=["Extraction"])
+app.include_router(fhir_root_router, prefix="", tags=["FHIR Conversion"])  # Root-level /to_fhir
+app.include_router(fhir_router, prefix="", tags=["FHIR Conversion"])
 
 # Root endpoint
 @app.get("/", tags=["Root"])

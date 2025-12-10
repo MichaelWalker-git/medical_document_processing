@@ -80,10 +80,11 @@ class RAGService:
         
         # Generate answer using LLM
         prompt = self._build_rag_prompt(question, context)
-        answer = await self.bedrock_service.generate_text(
+        response = await self.bedrock_service.invoke_claude_sonnet(
             prompt=prompt,
             max_tokens=500,
         )
+        answer = response["content"]
         
         # Format sources
         sources = []
@@ -135,35 +136,26 @@ class RAGService:
         # Convert embedding to pgvector format
         embedding_str = "[" + ",".join(map(str, query_embedding)) + "]"
         
-        # Build query with optional document filter
+        # Execute raw SQL with asyncpg
         if document_id:
-            query = text("""
+            sql = f"""
                 SELECT id, document_id, content, chunk_index, token_count,
-                       embedding <-> :embedding::vector AS distance
+                       embedding <-> '{embedding_str}'::vector AS distance
                 FROM document_chunks
-                WHERE document_id = :document_id
+                WHERE document_id = {document_id}
                 ORDER BY distance
-                LIMIT :limit
-            """)
-            params = {
-                "embedding": embedding_str,
-                "document_id": document_id,
-                "limit": top_k,
-            }
+                LIMIT {top_k}
+            """
         else:
-            query = text("""
+            sql = f"""
                 SELECT id, document_id, content, chunk_index, token_count,
-                       embedding <-> :embedding::vector AS distance
+                       embedding <-> '{embedding_str}'::vector AS distance
                 FROM document_chunks
                 ORDER BY distance
-                LIMIT :limit
-            """)
-            params = {
-                "embedding": embedding_str,
-                "limit": top_k,
-            }
+                LIMIT {top_k}
+            """
         
-        result = await db.execute(query, params)
+        result = await db.execute(text(sql))
         rows = result.fetchall()
         
         # Convert rows to chunk objects with distances

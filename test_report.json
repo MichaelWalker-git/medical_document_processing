@@ -1,0 +1,370 @@
+{
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "duration": 25.25
+  },
+  "results": [
+    {
+      "note": "soap_01",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 63,
+          "time": 0.03
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 645,
+          "time": 2.73,
+          "summary": "The patient presented for an annual physical exam with no complaints. Key findings included overweig..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 0.08,
+          "patient_name": null,
+          "num_diagnoses": 0,
+          "num_medications": 0,
+          "has_vitals": true,
+          "overall_confidence": 0.83,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    },
+    {
+      "note": "soap_02",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 64,
+          "time": 0.0
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 672,
+          "time": 1.69,
+          "summary": "The patient presented for follow-up on hyperlipidemia with elevated LDL (165 mg/dL) and low HDL (38 ..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 0.01,
+          "patient_name": null,
+          "num_diagnoses": 0,
+          "num_medications": 0,
+          "has_vitals": true,
+          "overall_confidence": 0.9,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    },
+    {
+      "note": "soap_03",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 65,
+          "time": 0.0
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 386,
+          "time": 1.56,
+          "summary": "The patient presented for a routine influenza vaccination. Clinical examination was unremarkable wit..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 0.01,
+          "patient_name": null,
+          "num_diagnoses": 0,
+          "num_medications": 0,
+          "has_vitals": false,
+          "overall_confidence": 0.95,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    },
+    {
+      "note": "soap_04",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 66,
+          "time": 0.01
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 710,
+          "time": 1.64,
+          "summary": "Arjun Singh presented with moderate-severe seasonal allergic rhinitis and allergic conjunctivitis, c..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 0.01,
+          "patient_name": null,
+          "num_diagnoses": 0,
+          "num_medications": 0,
+          "has_vitals": false,
+          "overall_confidence": 0.55,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    },
+    {
+      "note": "soap_05",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 67,
+          "time": 0.0
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 764,
+          "time": 2.1,
+          "summary": "The patient presented for follow-up on hyperlipidemia management, reporting good adherence to atorva..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 1.19,
+          "patient_name": null,
+          "num_diagnoses": 1,
+          "num_medications": 2,
+          "has_vitals": true,
+          "overall_confidence": 0.81,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    },
+    {
+      "note": "soap_06",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 68,
+          "time": 0.01
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 994,
+          "time": 2.58,
+          "summary": "This 46-year-old female presented with a 3-week history of fatigue, low-grade fever, joint pain, hai..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 0.27,
+          "patient_name": null,
+          "num_diagnoses": 1,
+          "num_medications": 0,
+          "has_vitals": true,
+          "overall_confidence": 0.7,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    },
+    {
+      "note": "soap_07",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 69,
+          "time": 0.01
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 791,
+          "time": 2.18,
+          "summary": "This 61-year-old male with type 2 diabetes mellitus, hypertension, and obesity presented with worsen..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 0.92,
+          "patient_name": null,
+          "num_diagnoses": 1,
+          "num_medications": 2,
+          "has_vitals": true,
+          "overall_confidence": 0.8,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    },
+    {
+      "note": "soap_08",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 70,
+          "time": 0.0
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 798,
+          "time": 2.49,
+          "summary": "This 32-year-old woman presented for an annual gynecological exam. Key findings included migraines w..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 0.28,
+          "patient_name": null,
+          "num_diagnoses": 1,
+          "num_medications": 0,
+          "has_vitals": true,
+          "overall_confidence": 0.72,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    },
+    {
+      "note": "soap_09",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 71,
+          "time": 0.01
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 837,
+          "time": 1.99,
+          "summary": "The note describes a 48-year-old male with type 2 diabetes, hypertension, obesity, obstructive sleep..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 0.93,
+          "patient_name": null,
+          "num_diagnoses": 2,
+          "num_medications": 1,
+          "has_vitals": true,
+          "overall_confidence": 0.81,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    },
+    {
+      "note": "soap_10",
+      "success": true,
+      "stages": {
+        "document": {
+          "success": true,
+          "document_id": 72,
+          "time": 0.01
+        },
+        "summary": {
+          "success": true,
+          "model": "anthropic.claude-3-sonnet-20240229-v1:0",
+          "tokens": 979,
+          "time": 2.18,
+          "summary": "A 33-year-old woman presented with recurrent episodes of palpitations, lightheadedness, and anxiety,..."
+        },
+        "extraction": {
+          "success": true,
+          "time": 0.28,
+          "patient_name": null,
+          "num_diagnoses": 1,
+          "num_medications": 0,
+          "has_vitals": false,
+          "overall_confidence": 0.67,
+          "num_flags": 0
+        },
+        "fhir": {
+          "success": true,
+          "time": 0.0,
+          "bundle_type": "collection",
+          "num_resources": 1
+        }
+      },
+      "flags": [],
+      "errors": []
+    }
+  ]
+}

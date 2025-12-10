@@ -20,12 +20,20 @@ class BedrockService:
     
     def __init__(self):
         """Initialize Bedrock client"""
-        self.client = boto3.client(
-            "bedrock-runtime",
-            region_name=settings.aws_region,
-            aws_access_key_id=settings.aws_access_key_id,
-            aws_secret_access_key=settings.aws_secret_access_key,
-        )
+        # Use profile if specified, otherwise use access keys or default credentials
+        session_kwargs = {"region_name": settings.aws_region}
+        
+        if settings.aws_profile:
+            session_kwargs["profile_name"] = settings.aws_profile
+        
+        session = boto3.Session(**session_kwargs)
+        
+        client_kwargs = {"region_name": settings.aws_region}
+        if settings.aws_access_key_id and settings.aws_secret_access_key:
+            client_kwargs["aws_access_key_id"] = settings.aws_access_key_id
+            client_kwargs["aws_secret_access_key"] = settings.aws_secret_access_key
+        
+        self.client = session.client("bedrock-runtime", **client_kwargs)
         self.sonnet_model = settings.bedrock_model_sonnet
         self.opus_model = settings.bedrock_model_opus
     
