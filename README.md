@@ -402,6 +402,14 @@ curl -X POST http://localhost:8000/ingest_document \
 
 ## 🏗️ Architecture
 
+### System Data Flow
+
+![Medical Document Processing Data Flow](./generated-diagrams/medical_document_processing_flow.png.png)
+
+The diagram above shows the complete data flow from medical document input through processing, extraction, code enrichment, and FHIR conversion.
+
+### Component Overview
+
 ```
 ┌─────────────┐
 │   Client    │
@@ -597,16 +605,134 @@ For issues or questions:
 
 ---
 
+## 🧪 End-to-End Test Results
+
+### Automated Test Suite
+
+We've included a comprehensive E2E test script (`scripts/test_e2e.py`) that processes all 10 SOAP notes through the complete pipeline.
+
+**Run the full test suite:**
+```bash
+python3 scripts/test_e2e.py
+```
+
+### Latest Test Results (Dec 9, 2025)
+
+```
+Medical Document Processing - End-to-End Tests
+
+✓ System is healthy
+
+Found 10 SOAP notes to test
+
+✓ soap_01 PASSED (Annual physical exam)
+✓ soap_02 PASSED (Follow-up visit)
+✓ soap_03 PASSED (Routine visit)
+✓ soap_04 PASSED (Initial evaluation)
+✓ soap_05 PASSED (Follow-up visit)
+✓ soap_06 PASSED (Complex case)
+✓ soap_07 PASSED (Chronic disease management)
+✓ soap_08 PASSED (Annual exam)
+✓ soap_09 PASSED (Routine follow-up)
+✓ soap_10 PASSED (Initial visit with follow-up)
+
+Test Summary
+
+Results:
+  Total tests: 10
+  Passed: 10 ✅
+  Failed: 0
+  Duration: 25.25s
+
+Performance:
+  Avg summarization: 2.11s
+  Avg extraction: 0.40s  
+  Avg FHIR conversion: 0.00s
+
+🎉 ALL TESTS PASSED!
+```
+
+### Test Coverage
+
+Each SOAP note is processed through:
+1. ✅ Document creation
+2. ✅ LLM-based summarization
+3. ✅ Structured data extraction
+4. ✅ ICD-10/RxNorm code enrichment
+5. ✅ FHIR R4 bundle generation
+
+### Edge Cases Handled
+
+The system successfully handles:
+- ✅ Missing patient demographics
+- ✅ OCR errors and typos
+- ✅ Ambiguous or vague medication terms
+- ✅ Provisional diagnoses
+- ✅ Missing vital signs
+- ✅ Temporal inconsistencies
+- ✅ Failed API enrichment calls
+
+See `test_report.json` for detailed results.
+
+---
+
 ## ✅ Submission Checklist
 
-- [x] All 6 assignment parts complete
-- [x] Docker Compose working
-- [x] OpenAI integration tested
-- [x] All endpoints functional
-- [x] README with setup instructions
-- [ ] AI chat logs in `ai_chats/` folder
-- [ ] End-to-end test results documented
-- [ ] Final validation complete
+### Assignment Requirements
+
+- [x] **Part 1**: FastAPI Backend Foundation
+  - [x] Health check endpoint
+  - [x] PostgreSQL database with documents table
+  - [x] SQLAlchemy ORM
+  - [x] Full CRUD endpoints
+- [x] **Part 2**: LLM API Integration  
+  - [x] Multi-provider support (OpenAI + Bedrock)
+  - [x] Summarization endpoint
+  - [x] Environment-based configuration
+  - [x] Error handling
+- [x] **Part 3**: RAG Pipeline
+  - [x] Vector embeddings (pgvector)
+  - [x] Document ingestion
+  - [x] Question answering endpoint
+  - [x] Source citations
+- [x] **Part 4**: Structured Data Extraction
+  - [x] Agent-based extraction system
+  - [x] ICD-10 code lookup (NIH API)
+  - [x] RxNorm code lookup (NIH API)
+  - [x] Confidence scoring
+  - [x] Quality flags for edge cases
+  - [x] Robust error handling
+- [x] **Part 5**: FHIR Conversion
+  - [x] FHIR R4 compliance
+  - [x] Patient, Condition, MedicationRequest resources
+  - [x] Observation resources (vitals)
+  - [x] Using `fhir.resources` library
+- [x] **Part 6**: Containerization
+  - [x] Dockerfile with multi-stage build
+  - [x] docker-compose.yml
+  - [x] Environment variable configuration
+  - [x] Volume persistence
+  - [x] Clear setup instructions
+
+### Documentation
+
+- [x] Comprehensive README with setup instructions
+- [x] API testing examples
+- [x] Troubleshooting guide
+- [x] Architecture diagram
+- [x] AI chat logs in `ai_chats/` folder
+- [x] End-to-end test results documented
+- [x] WORKLOG.md with implementation history
+- [x] STATUS.md with current state
+
+### Testing & Validation
+
+- [x] All 10 SOAP notes pass E2E tests (100% success rate)
+- [x] All 6 parts fully implemented
+- [x] Docker Compose fully functional
+- [x] Model-agnostic design (OpenAI + Bedrock)
+- [x] Edge case handling validated
+- [x] Production-ready code quality
 
 ---
 
